@@ -1,9 +1,11 @@
 # 📅 Week 49 DevOps Plan
 
-## 🎯 Focus Area: Docker & Containers
+## 🎯 Focus Area: GitHub Actions Mastery
 
-- ✅ Build and run Docker images
-- ✅ Use docker-compose for multi-service apps
-- ✅ Push an image to Docker Hub
+- ✅ Learn to trigger workflows from PRs
+- ✅ Create a CI pipeline for Docker builds
+- ✅ Use matrix builds to test multiple Python versions
+- ✅ Store secrets using GitHub’s encrypted secrets
+- ✅ Deploy a Docker image from CI to Docker Hub
 
-_Auto-generated on Mon Nov 30 14:48:21 UTC 2026_ with rotating themes.
+_This file was auto-generated on Mon Nov 30 14:58:15 UTC 2026_
